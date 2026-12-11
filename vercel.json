@@ -1,8 +1,5 @@
 {
   "framework": "node",
-  "functions": {
-    "toast-bread.ts": {}
-  },
   "routes": [
     {
       "source": "/(.*)",
