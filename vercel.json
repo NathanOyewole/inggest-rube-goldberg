@@ -1,0 +1,14 @@
+{
+  "framework": "vite",
+  "functions": {
+    "toast-bread.ts": {
+      "runtime": "nodejs20.x"
+    }
+  },
+  "routes": [
+    {
+      "source": "/(.*)",
+      "dest": "toast-bread.ts"
+    }
+  ]
+}

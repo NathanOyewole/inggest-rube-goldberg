@@ -1,0 +1,21 @@
+{
+  "name": "inggest-rube-goldberg",
+  "version": "1.0.0",
+  "description": "Rube Goldberg workflow using all 12 Inngest primitives for the 12 Days of [weird] Workflows challenge",
+  "main": "toast-bread.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/toast-bread.js"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "keywords": [
+    "ingest",
+    "rube-goldberg",
+    "12-days",
+    "workflow"
+  ],
+  "author": "NathanOyewole",
+  "license": "MIT"
+}
