@@ -1,5 +1,5 @@
 {
-  "framework": "vite",
+  "framework": "other",
   "functions": {
     "toast-bread.ts": {
       "runtime": "nodejs20.x"
