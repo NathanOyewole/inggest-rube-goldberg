@@ -1,9 +1,7 @@
 {
   "framework": "node",
   "functions": {
-    "toast-bread.ts": {
-      "runtime": "nodejs20.x"
-    }
+    "toast-bread.ts": {}
   },
   "routes": [
     {
